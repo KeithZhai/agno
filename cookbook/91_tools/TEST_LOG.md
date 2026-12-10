@@ -1,5 +1,20 @@
 # Test Log
 
+### tinyfish_tools.py
+
+**Status:** PASS (toolkit against the live TinyFish API); agent runs not run (no OpenAI key in the test environment)
+
+**Description:** Called every tool the two agents use, sync and async, against the live API:
+`search_web` with `include_domains=["github.com"]` (10 results, all on github.com) and
+`domain_type="research_paper"`, `fetch_pages` on two URLs, `run_web_agent` on quotes.toscrape.com,
+and the browser tools (navigate, navigate to page 2, read content, close) on a TinyFish remote browser.
+
+**Result:** All calls returned the expected data; the web agent run COMPLETED in 3 steps; both browser
+sessions were deleted on close (no running sessions left). The `print_response` runs need
+`OPENAI_API_KEY` and were not run here.
+
+---
+
 ### nano_banana_tools.py (Nano Banana 3 default, reference images)
 
 **Status:** PASS

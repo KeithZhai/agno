@@ -190,6 +190,7 @@ seltz = ["seltz>=0.2.0"]
 superserve = ["superserve"]
 tavily = ["tavily-python>=0.7.9"]
 telegram = ["pyTelegramBotAPI>=4.32.0", "aiohttp"]
+tinyfish = ["playwright"]
 todoist = ["todoist-api-python"]
 trafilatura = ["trafilatura"]
 twelvelabs = ["twelvelabs>=1.2.8"]
@@ -358,6 +359,7 @@ tools = [
   "agno[superserve]",
   "agno[tavily]",
   "agno[telegram]",
+  "agno[tinyfish]",
   "agno[todoist]",
   "agno[trafilatura]",
   "agno[twelvelabs]",
